@@ -1,4 +1,4 @@
-<a href="https://ajayaraj.vercel.app"><picture><source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg"><img src="assets/banner-dark.svg" alt="Ajaya Raj A N, AI and ML engineering student" width="100%"></picture></a>
+<a href="https://ajayaraj.vercel.app"><picture><source media="(prefers-color-scheme: light)" srcset="assets/banner-led-light.svg"><img src="assets/banner-led-dark.svg" alt="Ajaya Raj A N, AI and ML engineering student" width="100%"></picture></a>
 
 I'm a fifth-semester computer science student (AI and machine learning) at AJ Institute of Engineering and Technology, Mangaluru. I build machine learning tools and full-stack web apps, and I like problems where a model's output helps someone decide what to do next.
 
